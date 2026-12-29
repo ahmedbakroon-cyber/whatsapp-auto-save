@@ -2,7 +2,7 @@
 
 <h1 align="center">WA Business Auto Save</h1>
 
-<p align="center">Every new WhatsApp Business customer becomes a contact, automatically.</p>
+<p align="center">Saves new WhatsApp Business customers as contacts from their notifications.</p>
 
 <p align="center">
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white">
